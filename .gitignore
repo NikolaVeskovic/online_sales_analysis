@@ -1,0 +1,11 @@
+# Ignorisi sve snimke ekrana
+*.png
+*.jpg
+*.jpeg
+
+# Ignorisi Python kes fajlove
+__pycache__/
+*.pyc
+
+# Ignorisi config.json iz Faze 8 (mozemo ga dodati vec sada)
+config.json
