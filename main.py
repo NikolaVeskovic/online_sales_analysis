@@ -1,18 +1,15 @@
 from product import Product
 from product_manager import ProductManager
 
-# Kreiranje instance menadžera proizvoda
 manager = ProductManager()
 
-# Dodavanje proizvoljnih proizvoda
-p1 = Product("Laptop", 85000, 5)
-p2 = Product("Miš", 2500, 15)
-p3 = Product("Tastatura", 4500, 10)
+# Promenjena imena i količine proizvoda na glavnoj grani
+p1 = Product("Premium Laptop", 95000, 3)
+p2 = Product("Gaming Miš", 3500, 20)
+p3 = Product("Mehanička Tastatura", 5500, 8)
 
 manager.add_product(p1)
 manager.add_product(p2)
 manager.add_product(p3)
 
-# Prikaz proizvoda i ukupne vrednosti inventara
-manager.display_all_products()
-print(f"\nUkupna vrednost inventara: {manager.get_total_value()} RSD")
+# Linije koda koje se odnose na prikaz zaliha i ukupne vrednosti inventara su obrisane!
